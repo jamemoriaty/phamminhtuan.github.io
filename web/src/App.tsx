@@ -24,15 +24,15 @@ type Lang = 'en' | 'zh'
 
 const COPY = {
   en: {
-    title: 'About Sen',
+    title: 'About me',
     paragraphs: [
-      "I'm Sen — a creative technologist living where code meets art. I spend my days around coding, creativity, playful interaction & design, and CG work. I love studying and combining skills across different fields — to create, and to explore more possibilities.",
+      "I am a Senior Analytics Engineer with 17+ years of experience in technology and software engineering, including 10+ years specializing in data engineering, analytics, and business intelligence across Pharmaceuticals, FMCG, Manufacturing, Education, and Energy. I possess a strong foundation in database development, system integration, and data transformation, with a proven track record of leading enterprise analytics initiatives and partnering with cross-functional stakeholders to elevate data accessibility, streamline reporting efficiency, and drive strategic decision-making.",
     ],
   },
-  zh: {
-    title: 'About Sen',
+  vn: {
+    title: 'About me',
     paragraphs: [
-      '我是 Sen——一个游走在代码与艺术之间的创意技术人。我常年和 Coding、创意、有趣的交互 & 设计、CG 创作等打交道，喜欢研究并组合不同领域的技能，来创造并探索更多可能性。',
+      'Tôi là Kỹ sư Phân tích Dữ liệu cấp cao (Senior Analytics Engineer) với hơn 17 năm kinh nghiệm trong lĩnh vực công nghệ và kỹ thuật phần mềm. Trong đó, tôi đã dành hơn 10 năm chuyên sâu về kỹ thuật dữ liệu (data engineering), phân tích dữ liệu và trí tuệ doanh nghiệp (business intelligence) tại các ngành như Dược phẩm, Hàng tiêu dùng nhanh (FMCG), Sản xuất, Giáo dục và Năng lượng. Tôi sở hữu nền tảng vững chắc về phát triển cơ sở dữ liệu, tích hợp hệ thống và chuyển đổi dữ liệu; đồng thời có bề dày thành tích trong việc dẫn dắt các sáng kiến ​​phân tích dữ liệu quy mô doanh nghiệp, phối hợp cùng các bên liên quan từ nhiều bộ phận khác nhau để nâng cao khả năng truy cập dữ liệu, tối ưu hóa quy trình báo cáo và thúc đẩy quá trình ra quyết định chiến lược.',
     ],
   },
 }
